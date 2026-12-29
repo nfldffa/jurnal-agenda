@@ -5,9 +5,32 @@ Aplikasi web lokal untuk mencatat dan mengelola agenda kegiatan Kepala Badan Kom
 **Author:** Naufal Daffa Erlangga
 **Copyright:** © 2026 Naufal Daffa Erlangga
 
+## Tampilan Aplikasi
+
+![Dashboard kalender agenda](docs/dashboard.jpg)
+
+![Menu Input Agenda](docs/input-agenda.jpg)
+
+![Menu Semua Record](docs/semua-record.jpg)
+
+![Panel Backup & Restore](docs/backup-restore.jpg)
+
 ## Latar Belakang
 
 Agenda pimpinan beserta dokumen pendukungnya sebelumnya tersebar di berbagai file dan sulit ditelusuri kembali per tanggal maupun per bulan. Aplikasi ini menyatukannya dalam satu jurnal digital: agenda dicatat lewat kalender, dokumen pendukung dilampirkan langsung pada agendanya, dan rekap kegiatan dapat diunduh sebagai paket rapi per hari atau per bulan untuk keperluan laporan.
+
+## Kenapa Dijalankan di Localhost
+
+Website ini **sengaja dijalankan secara lokal (localhost)** di laptop/PC, bukan di-hosting ke internet. Alasannya, aplikasi ini dibuat khusus untuk kebutuhan **Kepala Badan Komunikasi Pemerintah (Kepala Bakom)**: mencatat agenda kegiatan pimpinan beserta notulen dan file pendukungnya. Data agenda pimpinan bersifat internal, sehingga tidak boleh terekspos ke jaringan publik.
+
+Dengan berjalan di localhost:
+
+- **Data tetap di perangkat pengguna.** Seluruh agenda, catatan, dan file lampiran tersimpan di folder aplikasi pada laptop/PC itu sendiri, tidak dikirim ke server mana pun.
+- **Tidak bisa diakses dari luar.** Aplikasi hanya terikat ke alamat `127.0.0.1`, sehingga hanya orang yang memegang perangkat tersebut yang bisa membukanya.
+- **Tetap bisa dipakai tanpa internet.** Setelah terpasang, aplikasi berjalan sepenuhnya secara offline.
+- **Tanpa biaya hosting dan tanpa akun.** Cukup klik launcher, aplikasi langsung terbuka di browser.
+
+Konsekuensinya, keamanan data mengikuti keamanan perangkatnya. Karena itu aplikasi dilengkapi backup otomatis harian dan restore, dan disarankan menyalin file backup ke media lain secara berkala.
 
 ## Fitur Utama
 
