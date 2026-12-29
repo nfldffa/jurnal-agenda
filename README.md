@@ -1,6 +1,6 @@
 # Jurnal Agenda Kepala Bakom
 
-Aplikasi web lokal untuk mencatat dan mengelola agenda kegiatan Kepala Badan Komunikasi Pemerintah Republik Indonesia. Aplikasi berjalan sepenuhnya di laptop/PC pengguna (localhost): seluruh data agenda, file lampiran, dan backup tersimpan di folder proyek pada komputer itu sendiri, tanpa cloud dan tanpa server eksternal.
+Aplikasi web lokal yang dipakai **asisten Kepala Badan Komunikasi Pemerintah (Kepala Bakom)** untuk mencatat dan mengelola agenda kegiatan Kepala Bakom. Aplikasi berjalan sepenuhnya di laptop/PC pengguna (localhost): seluruh data agenda, file lampiran, dan backup tersimpan di folder proyek pada komputer itu sendiri, tanpa cloud dan tanpa server eksternal.
 
 **Author:** Naufal Daffa Erlangga
 **Copyright:** © 2026 Naufal Daffa Erlangga
@@ -21,7 +21,7 @@ Agenda pimpinan beserta dokumen pendukungnya sebelumnya tersebar di berbagai fil
 
 ## Kenapa Dijalankan di Localhost
 
-Website ini **sengaja dijalankan secara lokal (localhost)** di laptop/PC, bukan di-hosting ke internet. Alasannya, aplikasi ini dibuat khusus untuk kebutuhan **Kepala Badan Komunikasi Pemerintah (Kepala Bakom)**: mencatat agenda kegiatan pimpinan beserta notulen dan file pendukungnya. Data agenda pimpinan bersifat internal, sehingga tidak boleh terekspos ke jaringan publik.
+Website ini **sengaja dijalankan secara lokal (localhost)** di laptop/PC, bukan di-hosting ke internet. Alasannya, aplikasi ini dibuat khusus untuk kebutuhan pencatatan agenda **Kepala Badan Komunikasi Pemerintah (Kepala Bakom)**, dan yang mengoperasikannya adalah **asisten Kepala Bakom** — mencatat agenda kegiatan pimpinan beserta notulen dan file pendukungnya dari laptop/PC asisten. Data agenda pimpinan bersifat internal, sehingga tidak boleh terekspos ke jaringan publik.
 
 Dengan berjalan di localhost:
 
