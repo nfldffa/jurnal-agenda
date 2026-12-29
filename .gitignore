@@ -1,0 +1,10 @@
+env/
+venv/
+.venv/
+__pycache__/
+data_kegiatan.json
+data_kegiatan.json.bak
+uploaded_files/
+backups/
+static/
+.streamlit/
